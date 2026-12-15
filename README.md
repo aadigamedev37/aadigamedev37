@@ -2,7 +2,7 @@
 
 **Gameplay Programmer · Unity & Unreal**
 
-🔗 **Portfolio:** [https://aadigamedev37.github.io/aditya-portfolio/](https://aadigamedev37.github.io/aditya-portfolio/) · ✉️ **Contact:** [aadi.gamedev@gmail.com](mailto:aadi.gamedev@gmail.com)
+🔗 **Portfolio:** [https://aditya-dange.vercel.app](https://aditya-dange.vercel.app) · ✉️ **Contact:** [aadi.gamedev@gmail.com](mailto:aadi.gamedev@gmail.com)
 
 ---
 
